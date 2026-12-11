@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="background" x1="120" y1="0" x2="1050" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172C30"/>
+      <stop offset="1" stop-color="#0C171C"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="345" y1="90" x2="1036" y2="625" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B5D2C1" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#B5D2C1" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1200v630H0z"/>
+  <circle cx="822" cy="320" r="330" fill="url(#glow)"/>
+  <g stroke="#D8E9DB" stroke-opacity=".16">
+    <path d="M690 0c-52 90-52 180 0 270s52 180 0 270-52 180 0 270"/>
+    <path d="M780 0c-52 90-52 180 0 270s52 180 0 270-52 180 0 270"/>
+    <path d="M870 0c-52 90-52 180 0 270s52 180 0 270-52 180 0 270"/>
+    <path d="M960 0c-52 90-52 180 0 270s52 180 0 270-52 180 0 270"/>
+    <path d="M610 180c130-86 266-86 408 0"/>
+    <path d="M590 270c148-94 306-94 474 0"/>
+    <path d="M588 370c157-95 321-95 492 0"/>
+    <path d="M620 470c135-85 281-85 438 0"/>
+  </g>
+  <rect x="775" y="106" width="234" height="418" rx="34" fill="#101D20" stroke="#D8E9DB" stroke-opacity=".48" stroke-width="2"/>
+  <rect x="791" y="137" width="202" height="355" rx="23" fill="#E8E9DD"/>
+  <rect x="858" y="119" width="68" height="5" rx="2.5" fill="#D8E9DB" fill-opacity=".72"/>
+  <circle cx="892" cy="209" r="37" fill="#B5C9B7"/>
+  <path d="M892 229s-22-13-22-28a12 12 0 0 1 22-6 12 12 0 0 1 22 6c0 15-22 28-22 28Z" fill="#24443D"/>
+  <text x="812" y="286" fill="#24443D" font-family="Arial, sans-serif" font-size="15" font-weight="700">TAKE A QUIET MOMENT</text>
+  <text x="812" y="315" fill="#49625A" font-family="Arial, sans-serif" font-size="12">Support, wherever you are.</text>
+  <rect x="812" y="341" width="160" height="48" rx="12" fill="#D5DFD1"/>
+  <circle cx="835" cy="365" r="9" fill="#72917A"/>
+  <path d="M831 365h8m-4-4v8" stroke="#F5F1E5" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="852" y="369" fill="#24443D" font-family="Arial, sans-serif" font-size="11">Grounding exercise</text>
+  <rect x="812" y="402" width="160" height="48" rx="12" fill="#D5DFD1"/>
+  <circle cx="835" cy="426" r="9" fill="#72917A"/>
+  <path d="M831 426h8m-4-4v8" stroke="#F5F1E5" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="852" y="430" fill="#24443D" font-family="Arial, sans-serif" font-size="11">Breathing guide</text>
+  <text x="88" y="215" fill="#B5D2C1" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="4">OFFLINE-FIRST MENTAL HEALTH SUPPORT</text>
+  <text x="82" y="300" fill="#F0EEE7" font-family="Georgia, serif" font-size="70">Calm in</text>
+  <text x="82" y="380" fill="#F0EEE7" font-family="Georgia, serif" font-size="70">Chaos</text>
+  <path d="M88 418h72" stroke="#B5D2C1" stroke-width="2"/>
+  <text x="88" y="457" fill="#C5D0CA" font-family="Arial, sans-serif" font-size="16">Care that stays with you.</text>
+  <text x="88" y="550" fill="#B5D2C1" font-family="Arial, sans-serif" font-size="11" letter-spacing="3">BILINGUAL  ·  BUILT FOR LOW-CONNECTIVITY SETTINGS</text>
+</svg>
