@@ -155,18 +155,62 @@ export const projects = [
       research: [
         {
           type: 'image',
-          src: '/images/bee-responsible/personas.webp',
-          alt: 'Bee-Responsible project personas',
-          caption: 'Personas · TODO: add details',
+          src: '/images/bee-responsible/user-profile-motivations.png',
+          alt: 'Bee-Responsible user profile describing Eric’s motivations',
+          caption: 'User profile · motivations',
         },
         {
-          type: 'pdf',
-          src: '/documents/bee-responsible-research.pdf',
-          title: 'Bee-Responsible research',
-          placeholder: true,
+          type: 'image',
+          src: '/images/bee-responsible/user-profile-goals.png',
+          alt: 'Bee-Responsible user profile outlining Eric’s goals and tasks',
+          caption: 'User profile · goals and tasks',
+        },
+        {
+          type: 'image',
+          src: '/images/bee-responsible/user-empathy-map.png',
+          alt: 'Bee-Responsible empathy map for Eric',
+          caption: 'User empathy map',
+        },
+        {
+          type: 'image',
+          src: '/images/bee-responsible/user-empathy-journey.png',
+          alt: 'Bee-Responsible user journey showing Eric’s experience',
+          caption: 'User empathy journey',
+        },
+      ],
+      ideation: [
+        {
+          type: 'image',
+          src: '/images/bee-responsible/storyboard.png',
+          alt: 'Bee-Responsible storyboard illustrating the user scenario',
+          caption: 'Storyboard',
         },
       ],
       prototype: [
+        {
+          type: 'image',
+          src: '/images/bee-responsible/first-prototype.png',
+          alt: 'Bee-Responsible first prototype showing the product scan and brand confirmation flow',
+          caption: 'First prototype',
+        },
+        {
+          type: 'image',
+          src: '/images/bee-responsible/revised-prototype.png',
+          alt: 'Bee-Responsible revised prototype and persona scenario',
+          caption: 'First prototype · revised',
+        },
+        {
+          type: 'image',
+          src: '/images/bee-responsible/designated-screens-1.png',
+          alt: 'Bee-Responsible designated app screens with user-flow annotations',
+          caption: 'Designated screens',
+        },
+        {
+          type: 'image',
+          src: '/images/bee-responsible/designated-screens-2.png',
+          alt: 'Bee-Responsible additional designated app screens with user-flow annotations',
+          caption: 'Designated screens · continued',
+        },
         {
           type: 'uizard',
           embedUrl: 'https://app.uizard.io/p/2a135c4f/embed',
